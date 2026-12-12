@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: Cite this archive for the collection and documentation only. The script header credits Lumerical Solutions, Inc. (2018). Preserve that notice and cite the vendor for its code.
+title: Lumerical FDTD analysis of spherical-particle scattering
+type: software
+repository-code: https://github.com/gmongell/AnsysLumericalFDTDScripts
+authors:
+- family-names: Mongelli
+  given-names: Guy Francis
+  affiliation: Mongelli Labs
