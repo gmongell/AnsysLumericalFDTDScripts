@@ -1,5 +1,7 @@
 # Lumerical FDTD analysis of spherical-particle scattering
 
+**[Mongelli Labs problem guide](https://github.com/gmongell/mongelli-labs-wolfram)** · [Small-particle scattering](https://github.com/gmongell/mongelli-labs-wolfram/blob/main/guides/scattering.md)
+
 The repository contains `mie_scattering_fdtd_analysis.lsf`, an analysis script that compares 3D FDTD scattering with analytical Mie results and visualizes local fields.
 
 ## Functions and engineering applications
